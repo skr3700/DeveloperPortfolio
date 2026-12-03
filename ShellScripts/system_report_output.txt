@@ -1,0 +1,22 @@
+================================
+      SYSTEM REPORT
+================================
+Date: Thu Dec  3 11:15:45 UTC 2026
+Username: shubham
+Hostname: LAPTOP-VJF8V7HF
+Operating System:
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.3G  955G   1% /
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       488Mi       3.2Gi       4.2Mi       156Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Linux Kernel:
+6.18.58.1-microsoft-standard-WSL2
+================================
+Report Generated Successfully
