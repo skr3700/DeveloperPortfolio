@@ -1,0 +1,13 @@
+total 44
+drwxr-x--- 4 shubham shubham 4096 Dec  3 11:31 .
+drwxr-xr-x 3 root    root    4096 Dec  3 11:00 ..
+-rw------- 1 shubham shubham   70 Dec  3 11:04 .bash_history
+-rw-r--r-- 1 shubham shubham  220 Dec  3 11:00 .bash_logout
+-rw-r--r-- 1 shubham shubham 3771 Dec  3 11:00 .bashrc
+drwx------ 2 shubham shubham 4096 Dec  3 11:01 .cache
+-rw------- 1 shubham shubham   68 Dec  3 11:31 .git-credentials
+-rw-r--r-- 1 shubham shubham   85 Dec  3 11:29 .gitconfig
+-rw-rw-r-- 1 shubham shubham    0 Dec  3 11:01 .motd_shown
+-rw-r--r-- 1 shubham shubham  807 Dec  3 11:00 .profile
+drwxr-xr-x 8 shubham shubham 4096 Dec  3 11:31 DeveloperPortfolio
+-rw-r--r-- 1 shubham shubham 1920 Dec  3 11:09 system_profile.txt
